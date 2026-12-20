@@ -45,7 +45,7 @@ pipeline {
             }
         }
 
-        stage('Deploy'){
+           /* stage('Deploy'){
             steps{
                 sh """
                     aws eks update-kubeconfig --region us-east-1 --name expense-dev
@@ -55,7 +55,7 @@ pipeline {
                     #helm upgrade frontend .
                 """
             }
-        }
+        }   */ 
 
 
         /* stage('Nexus Artifact Upload'){
